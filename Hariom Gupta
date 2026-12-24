@@ -1,0 +1,24 @@
+# Quantum Entanglement
+
+Creating and measuring a Bell state with Qiskit.
+
+## What this does
+
+`bell.py` prepares two qubits in the Bell state
+
+(|00> + |11>) / sqrt(2)
+
+using a Hadamard gate followed by a CNOT gate, then measures
+both qubits many times.
+
+## Why it is interesting
+
+The two qubits always agree: the results are only `00` and `11`,
+each about half the time. Neither qubit has a definite value on
+its own, but together they are perfectly correlated. That is
+entanglement.
+
+## Run it
+
+    pip install qiskit
+    python bell.py
